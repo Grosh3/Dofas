@@ -1,0 +1,230 @@
+<resources>
+    <string name="app_name">DOFAS</string>
+
+    <!-- MainActivity -->
+    <string name="new_valve">НОВ. ЗАДВИЖКА</string>
+    <string name="to_list">К СПИСКУ (%d)</string>
+    <!-- HELP -->
+    <string name="help_title_armatura">Справка: Арматура</string>
+    <string name="help_text_armatura">Поиск арматуры выполняется по наименованию, ИСУ, сборке, KKS и совпадению слов в описании.\n\nДолгое нажатие по найденной карточке позволяет редактировать запись или удалить её. Короткое нажатие открывает фрагменты блокировок (если они есть). Отметка карточки позволяет добавить позицию в «Рабочий список» — в нём содержатся все отмеченные карточки текущей сессии. Процесс можно закрыть долгим нажатием на кнопку «К списку». При выходе из «Рабочего списка» пользователю будет предложено сохранить его. Кнопка с открытым списком активна, пока пользователь или Android не завершат процесс приложения.\n\nВведённая в поисковике команда #ВСЕ выводит на экран все позиции арматуры из БД.</string>
+
+    <string name="help_title_sensors">Справка: Датчики</string>
+    <string name="help_text_sensors">Поиск датчиков выполняется по KKS, названию позиции и совпадению слов в её описании.\n\nВведённая в поисковике команда #ВСЕ выводит на экран все позиции датчиков из БД.\n\n* БД датчиков основана на Б5; по некоторым позициям других Б могут быть несовпадения.</string>
+
+    <string name="help_title_setpoints">Справка: Уставки</string>
+    <string name="help_text_setpoints">Поиск уставок выполняется по названию позиции или совпадению слов в её описании.
+
+Также возможен поиск по группам при вводе одной из следующих команд:
+#ВСЕ\n#ОБЩЕБЛОЧНЫЕ\n#КОТЕЛ\n#ТУРБИНА\n#ПТН\n#ПЭН\n#АСАРБ\n#РВП\n#БРОУ\n#УКТЗМ\n#ГРП\n#БНС\n#МЩКО\n#МЩМАШЗАЛА\n#МЩПТ\n#МЩВТ\n#МЩОБЩЕСТАНЦИОННОЙБОЙЛЕРНОЙ\n#БОЙЛЕРНАЯ\n#ПЭУ\n#ПОК\n#ОМХ\n#МАЗУТОНАСОСНАЯ\n#УЗЗВ\n#ХВО\n#БОУ\n#ЭКСПРЕССЛАБОРАТОРИЯ\n#ЭЛЕКТРОЛИЗНАЯ\n#АЗКС\n#ВОЗДУШНАЯ КОМПРЕССОРНАЯ</string>
+
+
+
+
+    <!-- Поиск -->
+    <string name="search_hint">Поиск арматуры</string>
+    <string name="search_hint_sensors">Поиск датчиков</string>
+    <string name="search_hint_setpoints">Поиск уставок</string>
+    <string name="empty_search">🔍 Ничего не найдено\nПопробуйте изменить запрос</string>
+
+    <!-- Диалоги для долгого тапа по кнопке -->
+    <!-- Диалог отмены нового списка -->
+    <string name="dialog_clear_selection_title">Отменить новый список?</string>
+    <string name="dialog_clear_selection_positive">Да</string>
+    <string name="dialog_clear_selection_negative">Нет</string>
+    <string name="toast_selection_cleared">Выбор очищен</string>
+
+    <!-- Диалог закрытия списка -->
+    <string name="dialog_close_list_title">Закрыть список \"%1$s\"?</string>
+    <string name="dialog_close_list_positive">Да</string>
+    <string name="dialog_close_list_negative">Нет</string>
+    <string name="toast_list_closed">Список закрыт</string>
+
+    <!-- Detail Activity -->
+    <string name="detail_title">Редактир.</string>
+    <string name="isy">ИСУ</string>
+    <string name="name">Наименование</string>
+    <string name="power_cabinet">Сборка</string>
+    <string name="location_description">Расположение сборки</string>
+    <string name="on_place">Расположение по месту</string>
+    <string name="full_name">Описание</string>
+    <string name="kks">KKS</string>
+    <string name="name_eng">name_eng</string>
+    <string name="ap50">ap_50</string>
+    <string name="mark">mark</string>
+    <string name="cda_cabinet">cda_cabinet</string>
+    <string name="cda_cabinet_position">cda_cabinet_position</string>
+    <string name="slot">slot</string>
+    <string name="toggle_extra_fields">▶ Дополнительные поля</string>
+    <string name="hide_extra_fields">▼ Скрыть дополнительные поля</string>
+    <string name="save">Сохранить</string>
+    <string name="saved_success">✅ Сохранено</string>
+    <string name="save_error">❌ Ошибка сохранения</string>
+    <string name="unsaved_changes">❌ Изменения не сохранены</string>
+    <string name="valve_not_found">Задвижка не найдена</string>
+    <string name="error_loading_data">Ошибка загрузки данных</string>
+    <string name="valve_id_not_passed">Ошибка: ID задвижки не передан</string>
+    <string name="no_name">Без названия</string>
+
+    <!-- ListDetailActivity -->
+    <string name="list_title">Список</string>
+    <string name="list_empty">Список пуст</string>
+    <string name="btn_assemble">◀ СОБРАТЬ</string>
+    <string name="btn_disassemble">РАЗОБРАТЬ ▶</string>
+    <string name="btn_save">СОХРАНИТЬ</string>
+    <string name="btn_cancel">ОТМЕНА</string>
+    <string name="btn_back_description">Закрыть</string>
+    <string name="status_assemble">СОБРАТЬ</string>
+    <string name="status_disassemble">РАЗОБРАТЬ</string>
+    <string name="status_assembled"> СОБРАНА</string>
+    <string name="status_disassembled"> РАЗОБРАНА</string>
+
+    <!-- 🔥 СТАТУСЫ ДВИГАТЕЛЯ И ККВ -->
+    <string name="status_motor_off">ДВ отключен</string>
+    <string name="status_motor_on">ДВ подключен</string>
+    <string name="status_motor_connected">ДВ подключен</string>
+    <string name="status_motor_disconnected">ДВ отключен</string>
+    <string name="status_box_installed">ККВ установлена</string>
+    <string name="status_box_removed">ККВ снята</string>
+    <!-- Статусы двигателя и ККВ для режима "СОБРАТЬ" -->
+    <string name="motor_connect">Подключить ДВ</string>
+    <string name="motor_disconnect">Отключить ДВ</string>
+    <string name="box_install">Установить ККВ</string>
+    <string name="box_remove">Снять ККВ</string>
+    <!-- Статусы для режима "СОБРАНА" (чекбокс отмечен) -->
+    <string name="status_motor_connected_full">ДВ подключен</string>
+    <string name="status_motor_disconnected_full">ДВ отключен</string>
+    <string name="status_box_installed_full">ККВ установлена</string>
+    <string name="status_box_removed_full">ККВ снята</string>
+
+    <string name="dialog_save_title">Сохранить список</string>
+    <string name="dialog_save_hint">Введите название списка</string>
+    <string name="dialog_save_positive">Сохранить</string>
+    <string name="dialog_save_negative">Отмена</string>
+    <string name="toast_saved">Список сохранён!</string>
+    <string name="toast_not_saved">Список не сохранён</string>
+    <string name="dialog_exit_title">Выйти без сохранения?</string>
+    <string name="dialog_exit_message">Список не будет сохранён. Продолжить?</string>
+    <string name="dialog_exit_positive">Да</string>
+    <string name="dialog_exit_negative">Нет</string>
+    <string name="default_list_name">Список</string>
+    <string name="content_description_move">Переместить</string>
+    <string name="content_description_motor_on">Отключить двигатель</string>
+    <string name="content_description_motor_off">Подключить двигатель</string>
+    <string name="content_description_box_on">Снять ККВ</string>
+    <string name="content_description_box_off">Установить ККВ</string>
+
+    <!-- Кнопки нижнего меню -->
+    <string name="setpoints">ЖУРНАЛ УСТАВОК</string>
+    <string name="sensors">СПИСОК ДАТЧИКОВ</string>
+    <string name="converter">ЗАМЕР ТЕМПЕРАТУРЫ</string>
+
+    <!-- Toast сообщения -->
+    <string name="toast_open_lists">Открыть сохранённые списки</string>
+    <string name="toast_open_help">Открыть справку</string>
+    <string name="toast_open_settings">Открыть настройки</string>
+    <string name="toast_open_setpoints">Открыть журнал уставок</string>
+    <string name="toast_open_sensors">Открыть список датчиков</string>
+    <string name="toast_open_converter">Открыть замер температуры</string>
+    <string name="toast_open_new_valve">Открыть создание новой задвижки</string>
+    <string name="toast_open_list">Открыть список (%d шт.)</string>
+    <string name="toast_added">Добавлено: %s</string>
+    <string name="toast_removed">Удалено: %s</string>
+    <string name="toast_blocking">Блокировка: %1$s для %2$s</string>
+
+    <string name="saved_lists_title">Сохранённые списки</string>
+    <string name="saved_lists_empty">📭 Нет сохранённых списков</string>
+    <string name="saved_lists_delete_title">Удалить список?</string>
+    <string name="saved_lists_delete_message">Удалить список "%s"?</string>
+    <string name="saved_lists_deleted">Список удалён</string>
+
+    <string name="dialog_rename_title">Переименовать список</string>
+    <string name="dialog_rename_positive">Сохранить</string>
+    <string name="dialog_rename_negative">Отмена</string>
+    <string name="toast_renamed">Список переименован</string>
+
+    <!-- SavedMeasurementsActivity -->
+    <string name="saved_measurements_title">Сохранённые замеры</string>
+    <string name="saved_measurements_empty">📭 Нет сохранённых замеров</string>
+    <string name="saved_measurements_delete_title">Удалить замер?</string>
+    <string name="saved_measurements_delete_message">Удалить замер "%s"?</string>
+    <string name="saved_measurements_deleted">Замер удалён</string>
+    <string name="saved_measurements_rename_title">Переименовать замер</string>
+    <string name="saved_measurements_renamed">Замер переименован</string>
+    <string name="saved_measurements_rename_positive">Сохранить</string>
+    <string name="saved_measurements_rename_negative">Отмена</string>
+    <string name="saved_measurements_options_rename">Переименовать</string>
+    <string name="saved_measurements_options_delete">Удалить</string>
+    <!-- Диалог выбора типа замера -->
+    <string name="dialog_measurement_title">Выберите тип замера</string>
+    <string name="measurement_mv">мВ</string>
+    <string name="measurement_ohm">Ом</string>
+    <!-- HELP TEMP -->
+    <string name="help_title_temperature">Справка: Замер температуры</string>
+    <string name="help_text_temperature">В основе замеров лежат градуировочные таблицы.
+
+Есть возможность сохранять и удалять результаты замеров.</string>
+
+    <!-- Группы оборудования для уставок -->
+    <!-- Группы оборудования для уставок -->
+    <string-array name="equipment_groups">
+        <item>#ОБЩЕБЛОЧНЫЕ</item>
+        <item>#КОТЕЛ</item>
+        <item>#ТУРБИНА</item>
+        <item>#ПТН</item>
+        <item>#ПЭН</item>
+        <item>#АСАРБ</item>
+        <item>#РВП</item>
+        <item>#БРОУ</item>
+        <item>#УКТЗМ</item>
+        <item>#ГРП</item>
+        <item>#БНС</item>
+        <item>#МЩКО</item>
+        <item>#МЩМАШЗАЛА</item>
+        <item>#МЩПТ</item>
+        <item>#МЩВТ</item>
+        <item>#МЩОБЩЕСТАНЦИОННОЙБОЙЛЕРНОЙ</item>
+        <item>#БОЙЛЕРНАЯ</item>
+        <item>#ПЭУ</item>
+        <item>#ПОК</item>
+        <item>#ОМХ</item>
+        <item>#МАЗУТОНАСОСНАЯ</item>
+        <item>#УЗЗВ</item>
+        <item>#ХВО</item>
+        <item>#БОУ</item>
+        <item>#ЭКСПРЕССЛАБОРАТОРИЯ</item>
+        <item>#ЭЛЕКТРОЛИЗНАЯ</item>
+        <item>#АЗКС</item>
+        <item>#ВОЗДУШНАЯ КОМПРЕССОРНАЯ</item>
+    </string-array>
+    <!-- Заголовки для MainActivity -->
+    <string name="title_armatura">Арматура</string>
+    <string name="title_sensors">Датчики</string>
+    <string name="title_setpoints">Уставки</string>
+    <string name="title_search">Поиск</string>
+
+    <!-- Список ключевых слов для подсветки в уставках -->
+    <string-array name="critical_operations">
+        <item>Отключение блока</item>
+        <item>Отключение котла</item>
+        <item>Отключение турбины</item>
+        <item>Отключение ПТН</item>
+        <item>Отключение ПЭН</item>
+        <item>Отключение ЦЭН</item>
+    </string-array>
+    <!-- Detail activity -->
+    <string name="delete_entity">Удалить запись</string>
+    <!-- Temperature activity -->
+    <string name="btn_inverse">🔄 Инверсия</string>
+    <string name="btn_inverse_active">🔄 Обычный режим</string>
+    <string name="hint_temperature_input">Введите температуру, °C</string>
+    <string name="hint_value_input">Введите значение</string>
+    <string name="hint_inverse">Инверсия</string>
+    <string name="content_desc_help">Справка</string>
+    <string name="content_desc_lists">Рабочие списки</string>
+    <string name="content_desc_settings">Настройки</string>
+    <string name="content_desc_saved_measurements">Сохранённые замеры</string>
+    <!-- Settings -->
+    <string name="about_button">О программе</string>
+    <string name="about_title">О программе</string>
+    <string name="about_text">Данному приложению не требуется доступ к сети Интернет, файлам устройства, камере, микрофону, местоположению, а также к любой информации об устройстве и пользователе. Сохранение и восстановление БД выполняются через безопасный механизм Storage Access Framework (SAF).\n\nЭкспорт и импорт файла БД (.db) предназначены для сохранения и восстановления отредактированных записей, сохранённых списков и замеров на новом устройстве; они затрагивают только записи, изменённые пользователем. Кроме того, в манифесте приложения включено автоматическое резервное копирование БД для восстановления (функция поддерживается на некоторых современных устройствах ряда известных производителей).\n\n</string>
+</resources>

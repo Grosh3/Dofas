@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Исключаем справочник из облачного бэкапа -->
+        <exclude domain="database" path="focus_data.db"/>
+    </cloud-backup>
+    <device-transfer>
+        <!-- Исключаем справочник при переносе данных на новое устройство -->
+        <exclude domain="database" path="focus_data.db"/>
+    </device-transfer>
+</data-extraction-rules>

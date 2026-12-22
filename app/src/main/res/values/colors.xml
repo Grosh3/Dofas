@@ -1,0 +1,136 @@
+<resources>
+    <!-- Фон кнопок главного экрана -->
+    <color name="main_button_background">#F8FDFD</color>
+
+
+    <color name="splash_background">#FF533492</color>
+    <!-- ========================================== -->
+    <!-- 9️⃣ ЦВЕТ ИКОНОК ТОП-ПАНЕЛИ -->
+    <!-- ========================================== -->
+    <color name="icon_top_panel_color">#1A73E8</color>
+    <!-- ========================================== -->
+    <!-- 1️⃣ БАЗОВЫЕ ЦВЕТА (СВЕТЛАЯ ТЕМА) -->
+    <!-- ========================================== -->
+    <color name="primary">#1A73E8</color>
+    <color name="primary_container">#D2E3FC</color>
+    <color name="secondary">#03DAC6</color>
+    <color name="tertiary">#FF6B6B</color>
+
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_surface">#202124</color>
+    <color name="on_surface_secondary">#5F6368</color>
+
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F5F5F5</color>
+    <color name="background">#F8F9FA</color>
+
+    <color name="status_bar">#FFFFFF</color>
+
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_elevation">#E8EAED</color>
+
+    <!-- ========================================== -->
+    <!-- 2️⃣ БАЗОВЫЕ ЦВЕТА (ТЁМНАЯ ТЕМА) -->
+    <!-- ========================================== -->
+    <color name="primary_dark">#4FC3F7</color>
+    <color name="primary_container_dark">#1A237E</color>
+    <color name="secondary_dark">#4DB6AC</color>
+    <color name="tertiary_dark">#EF5350</color>
+
+    <color name="on_primary_dark">#121212</color>
+    <color name="on_surface_dark">#E8EAED</color>
+    <color name="on_surface_secondary_dark">#9AA0A6</color>
+
+    <color name="surface_dark">#1E1E1E</color>
+    <color name="surface_variant_dark">#2D2D2D</color>
+    <color name="background_dark">#121212</color>
+
+    <color name="status_bar_dark">#1E1E1E</color>
+
+    <color name="card_background_dark">#2D2D2D</color>
+    <color name="card_elevation_dark">#3D3D3D</color>
+
+    <!-- ========================================== -->
+    <!-- 3️⃣ ЦВЕТА ДЛЯ ОВЕРЛЕЯ -->
+    <!-- ========================================== -->
+    <color name="overlay_background">#CC000000</color>
+    <!-- Кнопки рабочего списка: СОБРАТЬ / РАЗОБРАТЬ -->
+    <color name="list_assemble_button">#388E3C</color>     <!-- светлая: зелёный -->
+    <color name="list_disassemble_button">#D32F2F</color>  <!-- светлая: красный -->
+    <!-- ========================================== -->
+    <!-- 4️⃣ ЦВЕТА СТАТУСОВ -->
+    <!-- ========================================== -->
+    <color name="btn_move_blue">#1976D2</color> <!-- стрелки синий-->
+    <color name="status_success">#2E7D32</color>   <!-- Зеленый - подключен/установлена -->
+    <color name="status_error">#2E7D32</color>     <!-- Красный - отключен/снята -->
+    <color name="status_warning">#2E7D32</color>   <!-- Оранжевый - ККВ снята -->
+
+    <!-- Двигатель -->
+    <!-- Material Green 800 -->
+    <color name="status_motor_on">#2E7D32</color><!-- Дв подключен -->
+    <color name="status_motor_off">#F44336</color> <!-- Дв отключен -->
+
+    <!-- ККВ -->
+    <color name="status_box_installed">#4CAF50</color>  <!-- ККВ установлена -->
+    <color name="status_box_removed">#2E7D32</color>    <!-- ККВ снята -->
+
+    <!-- ========================================== -->
+    <!-- 5️⃣ ЦВЕТА КНОПОК -->
+    <!-- ========================================== -->
+    <color name="btn_default">#888888</color>          <!-- Кнопка по умолчанию (серая) -->
+    <color name="btn_motor_on">#2E7D32</color>         <!-- Двигатель включен -->
+    <color name="btn_motor_off">#F44336</color>        <!-- Двигатель выключен -->
+    <color name="btn_box_installed">#2E7D32</color>    <!-- ККВ установлена -->
+    <color name="btn_box_removed">#FF9800</color>      <!-- ККВ снята -->
+
+    <!-- ========================================== -->
+    <!-- 6️⃣ ЦВЕТА ДЛЯ КАРТОЧЕК -->
+    <!-- ========================================== -->
+    <color name="card_checked_background">#FEF9E7</color>  <!-- Мягкий бежевый для отмеченных карточек -->
+
+    <!-- ========================================== -->
+    <!-- 7️⃣ ЦВЕТА ПОДСВЕТКИ -->
+    <!-- ========================================== -->
+    <color name="kks_highlight">#FFEB3B</color>           <!-- Желтый для подсветки KKS -->
+    <color name="critical_operation_red">#D32F2F</color>  <!-- Темно-красный для критических операций -->
+    <color name="operation_default">#1565C0</color>       <!-- Синий для обычных операций -->
+
+    <!-- ========================================== -->
+    <!-- 8️⃣ ДОПОЛНИТЕЛЬНЫЕ ЦВЕТА -->
+    <!-- ========================================== -->
+    <color name="error">#D32F2F</color>
+    <color name="error_dark">#EF5350</color>
+    <color name="success">#388E3C</color>
+    <color name="success_dark">#66BB6A</color>
+    <color name="warning">#F57C00</color>
+    <color name="warning_dark">#FFA726</color>
+
+    <color name="kks_green_dark">#2E7D32</color>
+    <!-- ========================================== -->
+    <!-- 9️⃣ ПОРОГИ ЦВЕТА ТЕМПЕРАТУРЫ -->
+    <!-- ========================================== -->
+
+    <color name="temp_color_normal">#2E7D32</color>   <!-- зелёный -->
+    <color name="temp_color_alarm">#2E7D32</color>    <!-- красный -->
+    <!-- ========================================== -->
+    <!-- 🔟 ЦВЕТ ИКОНКИ ИНВЕРСИИ -->
+    <!-- ========================================== -->
+    <color name="inverse_icon_color">#1A73E8</color>
+    <!-- Диалог выбора типа замера -->
+    <color name="measurement_dialog_title">#202124</color>          <!-- заголовок -->
+    <color name="measurement_dialog_text">#202124</color>           <!-- текст на кнопках -->
+    <color name="measurement_dialog_mv_bg">#E8E0F0</color>          <!-- фон кнопки мВ -->
+    <color name="measurement_dialog_ohm_bg">#FFF8E0</color>         <!-- фон кнопки Ом -->
+    <color name="measurement_dialog_divider">#9E9E9E</color>        <!-- разделители -->
+    <!-- 🔟 ТЕМПЕРАТУРА КАРТОЧКА РЕЗУЛЬТАТ -->
+    <color name="temp_calc_value">#5F6368</color>   <!-- светлая: тёмно-серый -->
+    <color name="temp_calc_temp">#2E7D32</color>    <!-- светлая: зелёный -->
+    <color name="temp_calc_inverse">#1565C0</color> <!-- светлая: синий -->
+    <color name="temp_calc_error">#D32F2F</color>   <!-- ошибка: красный -->
+    <!-- Обход бага Huawei EMUI 9: заменяем селектор Material на обычный цвет -->
+    <color name="m3_default_color_secondary_text">#5F6368</color>
+    <color name="m3_default_color_on_surface_variant">#5F6368</color>
+    <color name="m3_default_color_on_surface_high_emphasis">#202124</color>
+    <color name="m3_default_color_on_surface_medium_emphasis">#5F6368</color>
+
+</resources>

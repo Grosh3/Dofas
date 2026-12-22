@@ -1,0 +1,59 @@
+<resources>
+    <!-- ===== ПЕРЕОПРЕДЕЛЕНИЕ ТОЛЬКО ДЛЯ НОЧНОГО РЕЖИМА ===== -->
+    <!-- Фон кнопок главного экрана (тёмная тема) -->
+    <color name="main_button_background">#2A2D33</color>
+    <!-- Ы -->
+    <color name="icon_top_panel_color">#4FC3F7</color>
+    <color name="primary">#4FC3F7</color>
+    <color name="primary_container">#1A237E</color>
+    <color name="secondary">#4DB6AC</color>
+    <color name="tertiary">#EF5350</color>
+
+    <color name="on_primary">#121212</color>
+    <color name="on_surface">#E8EAED</color>
+    <color name="on_surface_secondary">#9AA0A6</color>
+
+    <color name="surface">#1E1E1E</color>
+    <color name="surface_variant">#2D2D2D</color>
+    <color name="background">#121212</color>
+
+    <color name="status_bar">#1E1E1E</color>
+
+    <color name="card_background">#2D2D2D</color>
+    <color name="card_elevation">#3D3D3D</color>
+
+    <color name="status_box_installed">#22FB62</color>  <!-- ККВ установлена -->
+    <color name="status_box_removed">#22FB62</color>
+    <color name="status_warning">#22FB62</color>   <!-- Оранжевый - ККВ снята -->
+
+    <color name="error">#FB0603</color>
+    <color name="success">#66BB6A</color>
+    <color name="warning">#FFA726</color>
+    <!-- Рабочий список -->
+    <!-- Кнопки рабочего списка: СОБРАТЬ / РАЗОБРАТЬ -->
+    <color name="list_assemble_button">#1A711E</color>     <!-- тёмная: зелёный темнее -->
+    <color name="list_disassemble_button">#7E0D0D</color>  <!-- тёмная: красный темнее -->
+    <color name="card_checked_background">#11082A</color>  <!-- Мягкий бежевый для отмеченных карточек -->
+    <color name="status_success">#22FB62</color>   <!-- Зеленый - подключен/установлена -->
+    <color name="status_error">#22FB62</color>     <!-- Красный - отключен/снята -->
+    <!-- Диалог выбора типа замера -->
+    <color name="measurement_dialog_title">#F6F5EF</color>
+    <color name="measurement_dialog_text">#E8EAED</color>
+    <color name="measurement_dialog_mv_bg">#3C2771</color>          <!-- тёмно-фиолетовый -->
+    <color name="measurement_dialog_ohm_bg">#564003</color>         <!-- тёмно-жёлтый -->
+    <color name="measurement_dialog_divider">#B6BFBA</color>
+    <!-- 🔟 ТЕМПЕРАТУРА КАРТОЧКА РЕЗУЛЬТАТ -->
+    <color name="temp_calc_value">#B0B0B0</color>   <!-- тёмная: светло-серый, читается на тёмном -->
+    <color name="temp_calc_temp">#66BB6A</color>    <!-- тёмная: светло-зелёный -->
+    <color name="temp_calc_inverse">#4FC3F7</color> <!-- тёмная: голубой -->
+    <color name="temp_calc_error">#EF5350</color>   <!-- тёмная: светло-красный -->
+    <!-- Обход бага Huawei EMUI 9 -->
+    <color name="m3_default_color_secondary_text">#9AA0A6</color>
+    <color name="m3_default_color_on_surface_variant">#9AA0A6</color>
+    <color name="m3_default_color_on_surface_high_emphasis">#E8EAED</color>
+    <color name="m3_default_color_on_surface_medium_emphasis">#9AA0A6</color>
+
+    <!-- Уставки-->
+    <color name="critical_operation_red">#EF5350</color>  <!-- светло-красный -->
+    <color name="operation_default">#76B8F8</color>       <!-- светло-синий -->
+</resources>
