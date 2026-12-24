@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOFAS — Database Of Fittings And Sensors</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 0 16px;
+      line-height: 1.6;
+      color: #1f2937;
+    }
+
+    h1 {
+      margin-bottom: 4px;
+    }
+
+    .subtitle {
+      color: #6b7280;
+      margin-top: 0;
+      font-size: 1.1em;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background: #2563eb;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      margin: 8px 0;
+    }
+
+    .btn:hover {
+      background: #1d4ed8;
+    }
+
+    .btn-secondary {
+      background: #e5e7eb;
+      color: #111827;
+    }
+
+    .btn-secondary:hover {
+      background: #d1d5db;
+    }
+
+    .screenshots {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .screenshots img {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      border: 1px solid #e5e7eb;
+    }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 16px;
+      border-top: 1px solid #e5e7eb;
+      color: #6b7280;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>DOFAS</h1>
+  <p class="subtitle">
+    Database Of Fittings And Sensors
+  </p>
+
+  <p>
+    Приложение-справочник подразделения ТАИ. Содержит базу данных датчиков,
+    арматуру с фрагментами блокировок, журнал уставок, калькулятор замеров
+    температуры термопар и термометров, основанный на градуировочных таблицах.
+  </p>
+
+  <p>
+    Приложение в открытом доступе содержит автоматически сгенерированную базу
+    данных, которая не содержит реальных данных — оно выполняет демонстрационную
+    роль. Код приложения открыт: любой пользователь может заполнить БД под свои нужды.
+  </p>
+
+  <p>
+    <a class="btn" href="https://github.com/Grosh3/Dofas/releases/latest/download/dofas_v1_1.apk">
+      ⬇ Скачать APK (6.8 MB)
+    </a>
+  </p>
+
+  <p>
+    <a class="btn btn-secondary" href="https://github.com/Grosh3/Dofas">
+      Исходный код на GitHub →
+    </a>
+  </p>
+
+  <h2>Скриншоты</h2>
+
+  <div class="screenshots">
+    <img src="screenshots/Screenshot_1.jpg" alt="Главный экран">
+    <img src="screenshots/Screenshot_2.jpg" alt="Список оборудования">
+    <img src="screenshots/Screenshot_3.jpg" alt="Карточка оборудования">
+    <img src="screenshots/Screenshot_4.jpg" alt="Фильтры и поиск">
+    <img src="screenshots/Screenshot_5.jpg" alt="Детали">
+    <img src="screenshots/Screenshot_6.jpg" alt="Форма">
+    <img src="screenshots/Screenshot_7.jpg" alt="Ещё экран">
+    <img src="screenshots/Screenshot_8.jpg" alt="Ещё экран">
+  </div>
+
+  <h2>Технологии</h2>
+
+  <ul>
+    <li>Kotlin / Java</li>
+    <li>Android SDK (minSdk 26, targetSdk 35)</li>
+    <li>ViewBinding</li>
+    <li>Локальная база данных (демо-данные)</li>
+  </ul>
+
+  <footer>
+    Автор: Mike Suvade<br>
+    Разработка велась совместно с веб-версией DeepSeek.<br>
+    Проект создан в учебно-демонстрационных целях.
+  </footer>
+
+</body>
+</html>
